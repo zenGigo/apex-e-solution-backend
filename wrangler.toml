@@ -1,0 +1,33 @@
+# APEX - E - SOLUTION
+# Backend — Cloudflare Worker + D1 (free tier)
+# API at /api/* . The Admin Panel UI lives in the frontend (admin.html);
+# this Worker serves the API + database only (see README.md).
+# After `npx wrangler d1 create apexesolutiondb`, paste the database_id it
+# prints into the [[d1_databases]] block below (replace PASTE_DATABASE_ID_HERE).
+
+# SHORT Worker name — planned live link:
+#   https://apexesolutionbackend.<your-subdomain>.workers.dev
+# (GitHub repo name can stay long: apex-e-solution-backend —
+# only the Cloudflare Worker name / live link is short.)
+name = "apexesolutionbackend"
+compatibility_date = "2025-07-18"
+main = "src/index.js"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "apexesolutiondb"
+database_id = "PASTE_DATABASE_ID_HERE"
+
+# Daily auto-news: 04:00 UTC = 09:30 IST, every day.
+# The scheduled() handler in src/index.js reads the enabled rows in
+# news_sources (empty by default — add a verified RSS feed first).
+[triggers]
+crons = ["0 4 * * *"]
+
+# Admin login secret — NEVER put a password in this file.
+# Set it with:  npx wrangler secret put ADMIN_PASSWORD
+# (then type your chosen admin password when asked; Cloudflare stores it,
+#  not the repo). Local dev uses .dev.vars instead (see .dev.vars.example).
+# After the first login, change the password in Admin -> Settings — it is
+# then stored as a SHA-256 hash in D1, and the secret is only used to sign
+# login tokens. The frontend-only demo password 'apex123' is NOT valid here.
