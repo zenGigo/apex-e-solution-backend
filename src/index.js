@@ -1,6 +1,6 @@
 // APEX - E - SOLUTION — Backend API (Cloudflare Worker + D1)
 // ===================================================================
-// Cyber Cafe & Common Service Centre, Imambada, Prasadi English,
+// Cyber Cafe & Common Service Centre, Imambada Chauk, Prasadi English,
 // Near Masjid, Arwal, Bihar - 804401. Phone/WhatsApp 7016131768.
 // Free tier only: Cloudflare Workers Free + D1 Free.
 // No password is stored in this file. Admin password comes only from the
@@ -131,7 +131,7 @@ async function publicContent(env) {
   const site = {
     name: settings.site_name || 'APEX - E - SOLUTION',
     tagline: settings.tagline || 'Cyber Cafe & Common Service Centre',
-    address: settings.address || 'Imambada, Prasadi English, Near Masjid, Arwal, Bihar - 804401',
+    address: settings.address || 'Imambada Chauk, Prasadi English, Near Masjid, Arwal, Bihar - 804401',
     phone: settings.phone || '7016131768',
     cscId: settings.csc_id || '455234340011',
     trustBanner: settings.trust_banner || 'Contact Us From Anywhere for Premium Service • 100% Genuine Work',
