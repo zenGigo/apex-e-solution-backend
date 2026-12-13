@@ -417,6 +417,11 @@ async function handleApi(request, env) {
         ).run();
         return json({ ok: true });
       }
+      if (method === 'DELETE' && parts[1] === 'services' && parts[2]) {
+        const id = parts[2];
+        await env.DB.prepare('DELETE FROM services WHERE id = ?').bind(id).run();
+        return json({ ok: true });
+      }
 
       // ------------------------------------------------------------- site text
       if (method === 'POST' && parts[1] === 'site' && parts.length === 2) {
