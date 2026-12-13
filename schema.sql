@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS site_content (
 );
 
 -- ------------------------------------------------------------------ services
--- The 9 Cyber Cafe / CSC services on the home page.
+-- The 40 Cyber Cafe / CSC services on the home page.
 CREATE TABLE IF NOT EXISTS services (
   id          TEXT PRIMARY KEY,
   name        TEXT NOT NULL,
