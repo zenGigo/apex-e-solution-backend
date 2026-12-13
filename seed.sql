@@ -57,26 +57,26 @@ INSERT OR IGNORE INTO services (id, name, description, icon, sort_order) VALUES
   ('mohar', 'मोहर बनवाना', 'मोहर बनवाना — रबर / प्री-इंक मोहर', '🔏', 39),
   ('birth-certificate', 'जन्म प्रमाण पत्र', 'जन्म प्रमाण पत्र Apply और Print', '👶', 40);
 
-INSERT OR IGNORE INTO products (id, name, category, detail, price, price_note, available, sort_order) VALUES
-  ('p01', 'Ball Pen', 'Stationery', 'Blue Ink • Pack of 1', NULL, 'Price on WhatsApp', 1, 1),
-  ('p02', 'Gel Pen', 'Stationery', 'Black • Smooth Writing', NULL, 'Price on WhatsApp', 1, 2),
-  ('p03', 'Pencil', 'Stationery', 'HB • Pack of 1', NULL, 'Price on WhatsApp', 1, 3),
-  ('p04', 'Eraser', 'Stationery', 'Dust-Free • Rubber', NULL, 'Price on WhatsApp', 1, 4),
-  ('p05', 'Sharpener', 'Stationery', 'Single Hole • Plastic', NULL, 'Price on WhatsApp', 1, 5),
-  ('p06', 'Scale', 'Stationery', '15cm • Plastic', NULL, 'Price on WhatsApp', 1, 6),
-  ('p07', 'Geometry Box', 'Stationery', 'Maths Set • 9 Pieces', NULL, 'Price on WhatsApp', 1, 7),
-  ('p08', 'Notebook', 'Stationery', '100 Pages • Ruled', NULL, 'Price on WhatsApp', 1, 8),
-  ('p09', 'Register', 'Stationery', '200 Pages • Hardbound', NULL, 'Price on WhatsApp', 1, 9),
-  ('p10', 'Colour Pencils', 'Stationery', '12 Shades • Pack', NULL, 'Price on WhatsApp', 1, 10),
-  ('p11', 'Glue', 'Stationery', '50ml • Adhesive', NULL, 'Price on WhatsApp', 1, 11),
-  ('p12', 'Stapler', 'Stationery', '24/6 • Metal', NULL, 'Price on WhatsApp', 0, 12),
-  ('p13', 'Kaju 500g', 'Dry Fruits', 'Cashew • Premium', NULL, 'Price on WhatsApp', 1, 13),
-  ('p14', 'Badam 500g', 'Dry Fruits', 'Almonds • Premium', NULL, 'Price on WhatsApp', 1, 14),
-  ('p15', 'Khajur 500g', 'Dry Fruits', 'Dates • Premium', NULL, 'Price on WhatsApp', 0, 15),
-  ('p16', 'Urdu Books', 'Books', 'Assorted • Educational', NULL, 'Price on WhatsApp', 1, 16),
-  ('p17', 'Ittar Rose', 'Ittar', '5ml • Natural Rose', NULL, 'Price on WhatsApp', 0, 17),
-  ('p18', 'Topi', 'Clothing', 'Cotton • White', NULL, 'Price on WhatsApp', 1, 18),
-  ('p19', 'Hijab', 'Clothing', 'Cotton • Black', NULL, 'Price on WhatsApp', 0, 19);
+INSERT OR IGNORE INTO products (id, name, category, detail, price, price_note, image_url, available, sort_order) VALUES
+  (('p01', 'p01', 'Ball Pen', 'Stationery', 'Blue Ink • Pack of 1', NULL, 'Price on WhatsApp', 1, 1, 'Ball Pen', 'Stationery', 'Blue Ink • Pack of 1', 'images/products/ball-pen.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p02', 'p02', 'Gel Pen', 'Stationery', 'Black • Smooth Writing', NULL, 'Price on WhatsApp', 1, 2, 'Gel Pen', 'Stationery', 'Black • Smooth Writing', 'images/products/gel-pen.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p03', 'p03', 'Pencil', 'Stationery', 'HB • Pack of 1', NULL, 'Price on WhatsApp', 1, 3, 'Pencil', 'Stationery', 'HB • Pack of 1', 'images/products/pencil.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p04', 'p04', 'Eraser', 'Stationery', 'Dust-Free • Rubber', NULL, 'Price on WhatsApp', 1, 4, 'Eraser', 'Stationery', 'Dust-Free • Rubber', 'images/products/eraser.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p05', 'p05', 'Sharpener', 'Stationery', 'Single Hole • Plastic', NULL, 'Price on WhatsApp', 1, 5, 'Sharpener', 'Stationery', 'Single Hole • Plastic', 'images/products/sharpener.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p06', 'p06', 'Scale', 'Stationery', '15cm • Plastic', NULL, 'Price on WhatsApp', 1, 6, 'Scale', 'Stationery', '15cm • Plastic', 'images/products/scale.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p07', 'p07', 'Geometry Box', 'Stationery', 'Maths Set • 9 Pieces', NULL, 'Price on WhatsApp', 1, 7, 'Geometry Box', 'Stationery', 'Maths Set • 9 Pieces', 'images/products/geometry-box.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p08', 'p08', 'Notebook', 'Stationery', '100 Pages • Ruled', NULL, 'Price on WhatsApp', 1, 8, 'Notebook', 'Stationery', '100 Pages • Ruled', 'images/products/notebook.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p09', 'p09', 'Register', 'Stationery', '200 Pages • Hardbound', NULL, 'Price on WhatsApp', 1, 9, 'Register', 'Stationery', '200 Pages • Hardbound', 'images/products/register.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p10', 'p10', 'Colour Pencils', 'Stationery', '12 Shades • Pack', NULL, 'Price on WhatsApp', 1, 10, 'Colour Pencils', 'Stationery', '12 Shades • Pack', 'images/products/colour-pencils.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p11', 'p11', 'Glue', 'Stationery', '50ml • Adhesive', NULL, 'Price on WhatsApp', 1, 11, 'Glue', 'Stationery', '50ml • Adhesive', 'images/products/glue.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p12', 'p12', 'Stapler', 'Stationery', '24/6 • Metal', NULL, 'Price on WhatsApp', 0, 12, 'Stapler', 'Stationery', '24/6 • Metal', 'images/products/stapler.jpg', NULL, 'Price on WhatsApp', 0)),
+  (('p13', 'p13', 'Kaju 500g', 'Dry Fruits', 'Cashew • Premium', NULL, 'Price on WhatsApp', 1, 13, 'Kaju 500g', 'Dry Fruits', 'Cashew • Premium', 'images/products/kaju.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p14', 'p14', 'Badam 500g', 'Dry Fruits', 'Almonds • Premium', NULL, 'Price on WhatsApp', 1, 14, 'Badam 500g', 'Dry Fruits', 'Almonds • Premium', 'images/products/badam.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p15', 'p15', 'Khajur 500g', 'Dry Fruits', 'Dates • Premium', NULL, 'Price on WhatsApp', 0, 15, 'Khajur 500g', 'Dry Fruits', 'Dates • Premium', 'images/products/khajur.jpg', NULL, 'Price on WhatsApp', 0)),
+  (('p16', 'p16', 'Urdu Books', 'Books', 'Assorted • Educational', NULL, 'Price on WhatsApp', 1, 16, 'Urdu Books', 'Books', 'Assorted • Educational', 'images/products/urdu-books.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p17', 'p17', 'Ittar Rose', 'Ittar', '5ml • Natural Rose', NULL, 'Price on WhatsApp', 0, 17, 'Ittar Rose', 'Ittar', '5ml • Natural Rose', 'images/products/ittar-rose.jpg', NULL, 'Price on WhatsApp', 0)),
+  (('p18', 'p18', 'Topi', 'Clothing', 'Cotton • White', NULL, 'Price on WhatsApp', 1, 18, 'Topi', 'Clothing', 'Cotton • White', 'images/products/topi.jpg', NULL, 'Price on WhatsApp', 1)),
+  (('p19', 'p19', 'Hijab', 'Clothing', 'Cotton • Black', NULL, 'Price on WhatsApp', 0, 19, 'Hijab', 'Clothing', 'Cotton • Black', 'images/products/hijab.jpg', NULL, 'Price on WhatsApp', 0));
 
 INSERT OR IGNORE INTO news (id, category, title, date, summary, source_name, source_url, is_demo, created_at) VALUES
   ('n01', 'Vacancy', 'BPSC Assistant Education Development Officer — 935 Posts', '2026-12-13', 'Bihar Public Service Commission (BPSC) ne Assistant Education Development Officer (AEDO) ke 935 posts ke liye vacancy nikali hai (Advt. No. 16/2026). Graduate candidates apply kar sakte hain. Online apply 1 December se shuru hai, aakhri tareekh 31 December 2026 hai, fee ₹100 hai.', 'FreeJobAlert — Bihar Govt Jobs', 'https://www.freejobalert.com/bihar-government-jobs/', 0, datetime('now')),
