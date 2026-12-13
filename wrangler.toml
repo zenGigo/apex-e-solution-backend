@@ -16,7 +16,7 @@ main = "src/index.js"
 [[d1_databases]]
 binding = "DB"
 database_name = "apexesolutiondb"
-database_id = "PASTE_DATABASE_ID_HERE"
+database_id = "2d09c964-2f4f-4c16-963b-83f8f84ec433"
 
 # Daily auto-news: 04:00 UTC = 09:30 IST, every day.
 # The scheduled() handler in src/index.js reads the enabled rows in
