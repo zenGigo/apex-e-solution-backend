@@ -95,6 +95,9 @@
     saveService: function (s) {
       return admin('POST', '/api/admin/services', s);
     },
+    deleteService: function (id) {
+      return admin('DELETE', '/api/admin/services/' + encodeURIComponent(id));
+    },
     saveSite: function (site) {
       return admin('POST', '/api/admin/site', site);
     },
