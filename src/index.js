@@ -82,6 +82,7 @@ function rowProduct(r) {
     id: r.id, name: r.name, category: r.category, detail: r.detail || '',
     price: r.price === null || r.price === undefined ? null : Number(r.price),
     priceNote: r.price_note || 'Price on WhatsApp',
+    image: r.image_url || null,
     available: r.available === 1,
   };
 }
