@@ -40,6 +40,7 @@ CREATE TABLE IF NOT EXISTS products (
   detail     TEXT NOT NULL DEFAULT '',
   price      INTEGER,
   price_note TEXT NOT NULL DEFAULT 'Price on WhatsApp',
+  image_url  TEXT NOT NULL DEFAULT '',
   available  INTEGER NOT NULL DEFAULT 1,
   sort_order INTEGER NOT NULL DEFAULT 0,
   updated_at TEXT NOT NULL DEFAULT (datetime('now'))
